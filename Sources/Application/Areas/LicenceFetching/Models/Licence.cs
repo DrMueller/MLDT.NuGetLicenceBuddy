@@ -1,3 +1,4 @@
+using System.Globalization;
 using JetBrains.Annotations;
 using Mmu.Mldt.NuGetLicenceBuddy.Infrastructure.LanguageExtensions.Types.Maybes;
 
@@ -34,7 +35,7 @@ namespace Mmu.Mldt.NuGetLicenceBuddy.Areas.LicenceFetching.Models
 
         public static Maybe<Licence> TryFindingByText(string licenceText)
         {
-            var lowerText = licenceText.ToLower();
+            var lowerText = licenceText.ToLower(CultureInfo.InvariantCulture);
             var licence = _allLicences.SingleOrDefault(f => lowerText.Contains(f.LicenceTextPart));
 
             return MaybeFactory.CreateFromNullable(licence);

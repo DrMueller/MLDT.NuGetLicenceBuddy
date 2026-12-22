@@ -16,7 +16,7 @@ namespace Mmu.Mldt.NuGetLicenceBuddy.Infrastructure.Options.Services.Servants.Im
                 .GetProperties()
                 .SelectMany(f => f.GetCustomAttributes(optionsAttrType, false))
                 .Cast<OptionAttribute>()
-                .OrderBy(f => f.ShortName);
+                .OrderBy(f => f.ShortName, StringComparer.InvariantCulture);
 
             var sb = new StringBuilder();
             sb.AppendLine("| Option | Description |");

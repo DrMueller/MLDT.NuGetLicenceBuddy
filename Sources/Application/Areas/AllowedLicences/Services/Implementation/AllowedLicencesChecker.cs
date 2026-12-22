@@ -1,3 +1,4 @@
+using System.Globalization;
 using Mmu.Mldt.NuGetLicenceBuddy.Areas.LicenceFetching.Models;
 using Mmu.Mldt.NuGetLicenceBuddy.Infrastructure.Logging.Services;
 using Mmu.Mldt.NuGetLicenceBuddy.Infrastructure.Outputs.Services;
@@ -21,12 +22,12 @@ namespace Mmu.Mldt.NuGetLicenceBuddy.Areas.AllowedLicences.Services.Implementati
             var allowedLicencesList = allowedLicences
                 .Replace("'", string.Empty)
                 .Split([','], StringSplitOptions.RemoveEmptyEntries)
-                .Select(f => f.ToLower().ToUpper())
+                .Select(f => f.ToLower(CultureInfo.InvariantCulture).ToUpper(CultureInfo.InvariantCulture))
                 .ToList();
 
             var foundLicenceIds = licences
                 .Select(f => f.Licence.Identifier)
-                .Select(f => f.ToUpper())
+                .Select(f => f.ToUpper(CultureInfo.InvariantCulture))
                 .Distinct()
                 .ToList();
 

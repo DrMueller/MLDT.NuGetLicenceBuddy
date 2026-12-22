@@ -41,7 +41,7 @@ namespace Mmu.Mldt.NuGetLicenceBuddy.Areas.LicenceFetching.Services.Implementati
             }
 
             return result
-                .OrderBy(f => f.NugetIdentifier)
+                .OrderBy(f => f.NugetIdentifier, StringComparer.InvariantCulture)
                 .ToList();
         }
     }
