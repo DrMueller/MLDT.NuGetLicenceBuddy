@@ -1,7 +1,7 @@
-﻿using JetBrains.Annotations;
-using Mmu.NuGetLicenceBuddy.Infrastructure.LanguageExtensions.Types.Maybes;
+using JetBrains.Annotations;
+using Mmu.Mldt.NuGetLicenceBuddy.Infrastructure.LanguageExtensions.Types.Maybes;
 
-namespace Mmu.NuGetLicenceBuddy.Areas.LicenceFetching.Models
+namespace Mmu.Mldt.NuGetLicenceBuddy.Areas.LicenceFetching.Models
 {
     [PublicAPI]
     public class Licence(

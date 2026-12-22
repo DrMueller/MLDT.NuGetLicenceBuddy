@@ -1,7 +1,7 @@
-﻿using JetBrains.Annotations;
-using Mmu.NuGetLicenceBuddy.Infrastructure.Logging.Models;
+using JetBrains.Annotations;
+using Mmu.Mldt.NuGetLicenceBuddy.Infrastructure.Logging.Models;
 
-namespace Mmu.NuGetLicenceBuddy.Infrastructure.Logging.Services.Implementation
+namespace Mmu.Mldt.NuGetLicenceBuddy.Infrastructure.Logging.Services.Implementation
 {
     [UsedImplicitly]
     public class LoggingService : ILoggingService

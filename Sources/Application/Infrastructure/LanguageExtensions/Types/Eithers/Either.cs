@@ -1,6 +1,6 @@
-using Mmu.NuGetLicenceBuddy.Infrastructure.LanguageExtensions.Types.Eithers.Implementation;
+using Mmu.Mldt.NuGetLicenceBuddy.Infrastructure.LanguageExtensions.Types.Eithers.Implementation;
 
-namespace Mmu.NuGetLicenceBuddy.Infrastructure.LanguageExtensions.Types.Eithers
+namespace Mmu.Mldt.NuGetLicenceBuddy.Infrastructure.LanguageExtensions.Types.Eithers
 {
     public abstract class Either<TLeft, TRight>
     {

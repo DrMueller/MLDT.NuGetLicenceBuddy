@@ -1,5 +1,5 @@
-﻿using JetBrains.Annotations;
-using Mmu.NuGetLicenceBuddy.Areas.PackageReading.Models;
+using JetBrains.Annotations;
+using Mmu.Mldt.NuGetLicenceBuddy.Areas.PackageReading.Models;
 using NuGet.Common;
 using NuGet.Frameworks;
 using NuGet.Packaging.Core;
@@ -7,7 +7,7 @@ using NuGet.Protocol;
 using NuGet.Protocol.Core.Types;
 using NuGet.Versioning;
 
-namespace Mmu.NuGetLicenceBuddy.Areas.PackageReading.Services.Servants.Implementation
+namespace Mmu.Mldt.NuGetLicenceBuddy.Areas.PackageReading.Services.Servants.Implementation
 {
     [UsedImplicitly]
     public class TransitiveDependencyFactory : ITransitiveDependencyFactory

@@ -1,8 +1,8 @@
-﻿using Mmu.NuGetLicenceBuddy.Areas.LicenceFetching.Models;
-using Mmu.NuGetLicenceBuddy.Infrastructure.Logging.Services;
-using Mmu.NuGetLicenceBuddy.Infrastructure.Outputs.Services;
+using Mmu.Mldt.NuGetLicenceBuddy.Areas.LicenceFetching.Models;
+using Mmu.Mldt.NuGetLicenceBuddy.Infrastructure.Logging.Services;
+using Mmu.Mldt.NuGetLicenceBuddy.Infrastructure.Outputs.Services;
 
-namespace Mmu.NuGetLicenceBuddy.Areas.AllowedLicences.Services.Implementation
+namespace Mmu.Mldt.NuGetLicenceBuddy.Areas.AllowedLicences.Services.Implementation
 {
     public class AllowedLicencesChecker(
         ILoggingService logger,

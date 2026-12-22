@@ -1,6 +1,6 @@
 using System.Linq.Expressions;
 
-namespace Mmu.NuGetLicenceBuddy.Infrastructure.LanguageExtensions.Invariance.Servants
+namespace Mmu.Mldt.NuGetLicenceBuddy.Infrastructure.LanguageExtensions.Invariance.Servants
 {
     internal static class ExpressionServant
     {

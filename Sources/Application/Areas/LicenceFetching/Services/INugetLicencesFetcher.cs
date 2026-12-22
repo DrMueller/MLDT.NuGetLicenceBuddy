@@ -1,7 +1,7 @@
-﻿using Mmu.NuGetLicenceBuddy.Areas.LicenceFetching.Models;
-using Mmu.NuGetLicenceBuddy.Areas.PackageReading.Models;
+using Mmu.Mldt.NuGetLicenceBuddy.Areas.LicenceFetching.Models;
+using Mmu.Mldt.NuGetLicenceBuddy.Areas.PackageReading.Models;
 
-namespace Mmu.NuGetLicenceBuddy.Areas.LicenceFetching.Services
+namespace Mmu.Mldt.NuGetLicenceBuddy.Areas.LicenceFetching.Services
 {
     public interface INugetLicencesFetcher
     {

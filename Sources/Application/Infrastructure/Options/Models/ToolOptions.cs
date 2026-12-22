@@ -1,7 +1,7 @@
-﻿using CommandLine;
+using CommandLine;
 using JetBrains.Annotations;
 
-namespace Mmu.NuGetLicenceBuddy.Infrastructure.Options.Models
+namespace Mmu.Mldt.NuGetLicenceBuddy.Infrastructure.Options.Models
 {
     [PublicAPI]
     public class ToolOptions

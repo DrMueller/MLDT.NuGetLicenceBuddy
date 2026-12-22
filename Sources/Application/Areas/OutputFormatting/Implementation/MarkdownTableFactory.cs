@@ -1,8 +1,8 @@
-﻿using JetBrains.Annotations;
-using Mmu.NuGetLicenceBuddy.Areas.LicenceFetching.Models;
-using Mmu.NuGetLicenceBuddy.Infrastructure.LanguageExtensions;
+using JetBrains.Annotations;
+using Mmu.Mldt.NuGetLicenceBuddy.Areas.LicenceFetching.Models;
+using Mmu.Mldt.NuGetLicenceBuddy.Infrastructure.LanguageExtensions;
 
-namespace Mmu.NuGetLicenceBuddy.Areas.OutputFormatting.Implementation
+namespace Mmu.Mldt.NuGetLicenceBuddy.Areas.OutputFormatting.Implementation
 {
     [UsedImplicitly]
     public class MarkdownTableFactory : IMarkdownTableFactory

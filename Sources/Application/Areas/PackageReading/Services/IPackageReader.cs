@@ -1,7 +1,7 @@
-﻿using Mmu.NuGetLicenceBuddy.Areas.PackageReading.Models;
-using Mmu.NuGetLicenceBuddy.Infrastructure.LanguageExtensions.Types.Maybes;
+using Mmu.Mldt.NuGetLicenceBuddy.Areas.PackageReading.Models;
+using Mmu.Mldt.NuGetLicenceBuddy.Infrastructure.LanguageExtensions.Types.Maybes;
 
-namespace Mmu.NuGetLicenceBuddy.Areas.PackageReading.Services
+namespace Mmu.Mldt.NuGetLicenceBuddy.Areas.PackageReading.Services
 {
     public interface IPackageReader
     {

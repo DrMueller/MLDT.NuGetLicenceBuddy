@@ -1,4 +1,4 @@
-﻿namespace Mmu.NuGetLicenceBuddy.Infrastructure.Outputs.Services.Implementation
+namespace Mmu.Mldt.NuGetLicenceBuddy.Infrastructure.Outputs.Services.Implementation
 {
     public class TaskOutputService : ITaskOutputService
     {

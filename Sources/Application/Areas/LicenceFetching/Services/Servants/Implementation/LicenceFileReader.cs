@@ -1,10 +1,10 @@
-﻿using JetBrains.Annotations;
-using Mmu.NuGetLicenceBuddy.Areas.LicenceFetching.Models;
-using Mmu.NuGetLicenceBuddy.Infrastructure.LanguageExtensions.Types.Maybes;
-using Mmu.NuGetLicenceBuddy.Infrastructure.LanguageExtensions.Types.Maybes.Implementation;
-using Mmu.NuGetLicenceBuddy.Infrastructure.Logging.Services;
+using JetBrains.Annotations;
+using Mmu.Mldt.NuGetLicenceBuddy.Areas.LicenceFetching.Models;
+using Mmu.Mldt.NuGetLicenceBuddy.Infrastructure.LanguageExtensions.Types.Maybes;
+using Mmu.Mldt.NuGetLicenceBuddy.Infrastructure.LanguageExtensions.Types.Maybes.Implementation;
+using Mmu.Mldt.NuGetLicenceBuddy.Infrastructure.Logging.Services;
 
-namespace Mmu.NuGetLicenceBuddy.Areas.LicenceFetching.Services.Servants.Implementation
+namespace Mmu.Mldt.NuGetLicenceBuddy.Areas.LicenceFetching.Services.Servants.Implementation
 {
     [UsedImplicitly]
     public class LicenceFileReader(

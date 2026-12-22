@@ -1,10 +1,10 @@
-﻿using JetBrains.Annotations;
-using Mmu.NuGetLicenceBuddy.Areas.Orchestration.Services;
-using Mmu.NuGetLicenceBuddy.Infrastructure.DependencyInjection;
-using Mmu.NuGetLicenceBuddy.Infrastructure.LanguageExtensions.Types.Maybes;
-using Mmu.NuGetLicenceBuddy.Infrastructure.Options.Services;
+using JetBrains.Annotations;
+using Mmu.Mldt.NuGetLicenceBuddy.Areas.Orchestration.Services;
+using Mmu.Mldt.NuGetLicenceBuddy.Infrastructure.DependencyInjection;
+using Mmu.Mldt.NuGetLicenceBuddy.Infrastructure.LanguageExtensions.Types.Maybes;
+using Mmu.Mldt.NuGetLicenceBuddy.Infrastructure.Options.Services;
 
-namespace Mmu.NuGetLicenceBuddy
+namespace Mmu.Mldt.NuGetLicenceBuddy
 {
     [PublicAPI]
     public class Program

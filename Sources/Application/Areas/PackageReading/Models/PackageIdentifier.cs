@@ -1,4 +1,4 @@
-﻿namespace Mmu.NuGetLicenceBuddy.Areas.PackageReading.Models
+namespace Mmu.Mldt.NuGetLicenceBuddy.Areas.PackageReading.Models
 {
     public record PackageIdentifier(
         string PackageName,

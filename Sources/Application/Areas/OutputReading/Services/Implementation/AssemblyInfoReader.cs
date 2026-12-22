@@ -1,10 +1,10 @@
-﻿using System.Diagnostics;
+using System.Diagnostics;
 using System.IO.Abstractions;
 using System.Reflection;
-using Mmu.NuGetLicenceBuddy.Areas.OutputReading.Models;
-using Mmu.NuGetLicenceBuddy.Infrastructure.Logging.Services;
+using Mmu.Mldt.NuGetLicenceBuddy.Areas.OutputReading.Models;
+using Mmu.Mldt.NuGetLicenceBuddy.Infrastructure.Logging.Services;
 
-namespace Mmu.NuGetLicenceBuddy.Areas.OutputReading.Services.Implementation
+namespace Mmu.Mldt.NuGetLicenceBuddy.Areas.OutputReading.Services.Implementation
 {
     public class AssemblyInfoReader(
         ILoggingService logger,

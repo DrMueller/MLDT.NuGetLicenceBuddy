@@ -1,9 +1,9 @@
 using System.Diagnostics.CodeAnalysis;
 using System.Linq.Expressions;
 using JetBrains.Annotations;
-using Mmu.NuGetLicenceBuddy.Infrastructure.LanguageExtensions.Invariance.Servants;
+using Mmu.Mldt.NuGetLicenceBuddy.Infrastructure.LanguageExtensions.Invariance.Servants;
 
-namespace Mmu.NuGetLicenceBuddy.Infrastructure.LanguageExtensions.Invariance
+namespace Mmu.Mldt.NuGetLicenceBuddy.Infrastructure.LanguageExtensions.Invariance
 {
     [PublicAPI]
     public static class Guard

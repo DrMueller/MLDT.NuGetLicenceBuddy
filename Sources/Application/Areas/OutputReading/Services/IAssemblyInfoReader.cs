@@ -1,6 +1,6 @@
-﻿using Mmu.NuGetLicenceBuddy.Areas.OutputReading.Models;
+using Mmu.Mldt.NuGetLicenceBuddy.Areas.OutputReading.Models;
 
-namespace Mmu.NuGetLicenceBuddy.Areas.OutputReading.Services
+namespace Mmu.Mldt.NuGetLicenceBuddy.Areas.OutputReading.Services
 {
     public interface IAssemblyInfoReader
     {

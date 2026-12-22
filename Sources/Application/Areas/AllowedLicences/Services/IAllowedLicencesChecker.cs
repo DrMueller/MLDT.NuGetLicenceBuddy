@@ -1,6 +1,6 @@
-﻿using Mmu.NuGetLicenceBuddy.Areas.LicenceFetching.Models;
+using Mmu.Mldt.NuGetLicenceBuddy.Areas.LicenceFetching.Models;
 
-namespace Mmu.NuGetLicenceBuddy.Areas.AllowedLicences.Services
+namespace Mmu.Mldt.NuGetLicenceBuddy.Areas.AllowedLicences.Services
 {
     public interface IAllowedLicencesChecker
     {

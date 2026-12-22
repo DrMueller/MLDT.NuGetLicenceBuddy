@@ -1,7 +1,7 @@
-﻿using System.IO.Abstractions;
-using Mmu.NuGetLicenceBuddy.Infrastructure.Logging.Services;
+using System.IO.Abstractions;
+using Mmu.Mldt.NuGetLicenceBuddy.Infrastructure.Logging.Services;
 
-namespace Mmu.NuGetLicenceBuddy.Infrastructure.Outputs.Services.Implementation
+namespace Mmu.Mldt.NuGetLicenceBuddy.Infrastructure.Outputs.Services.Implementation
 {
     public class OutputWriter(
         ILoggingService logger,

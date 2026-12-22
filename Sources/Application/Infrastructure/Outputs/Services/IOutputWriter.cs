@@ -1,4 +1,4 @@
-﻿namespace Mmu.NuGetLicenceBuddy.Infrastructure.Outputs.Services
+namespace Mmu.Mldt.NuGetLicenceBuddy.Infrastructure.Outputs.Services
 {
     public interface IOutputWriter
     {

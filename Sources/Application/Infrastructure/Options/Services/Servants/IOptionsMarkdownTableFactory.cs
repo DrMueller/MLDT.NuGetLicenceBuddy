@@ -1,4 +1,4 @@
-﻿namespace Mmu.NuGetLicenceBuddy.Infrastructure.Options.Services.Servants
+namespace Mmu.Mldt.NuGetLicenceBuddy.Infrastructure.Options.Services.Servants
 {
     public interface IOptionsMarkdownTableFactory
     {

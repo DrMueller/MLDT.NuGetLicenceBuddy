@@ -1,12 +1,12 @@
-﻿using System.IO.Abstractions;
+using System.IO.Abstractions;
 using JetBrains.Annotations;
-using Mmu.NuGetLicenceBuddy.Areas.LicenceFetching.Models;
-using Mmu.NuGetLicenceBuddy.Areas.LicenceFetching.Services.Servants;
-using Mmu.NuGetLicenceBuddy.Areas.PackageReading.Models;
-using Mmu.NuGetLicenceBuddy.Infrastructure.LanguageExtensions.Types.Maybes;
-using Mmu.NuGetLicenceBuddy.Infrastructure.Logging.Services;
+using Mmu.Mldt.NuGetLicenceBuddy.Areas.LicenceFetching.Models;
+using Mmu.Mldt.NuGetLicenceBuddy.Areas.LicenceFetching.Services.Servants;
+using Mmu.Mldt.NuGetLicenceBuddy.Areas.PackageReading.Models;
+using Mmu.Mldt.NuGetLicenceBuddy.Infrastructure.LanguageExtensions.Types.Maybes;
+using Mmu.Mldt.NuGetLicenceBuddy.Infrastructure.Logging.Services;
 
-namespace Mmu.NuGetLicenceBuddy.Areas.LicenceFetching.Services.Implementation
+namespace Mmu.Mldt.NuGetLicenceBuddy.Areas.LicenceFetching.Services.Implementation
 {
     [UsedImplicitly]
     public class NugetLicencesFetcher(

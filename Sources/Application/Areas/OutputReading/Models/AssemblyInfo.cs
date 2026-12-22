@@ -1,4 +1,4 @@
-﻿namespace Mmu.NuGetLicenceBuddy.Areas.OutputReading.Models
+namespace Mmu.Mldt.NuGetLicenceBuddy.Areas.OutputReading.Models
 {
     public record AssemblyInfo(string AssemblyName, string AssemblyVersion)
     {

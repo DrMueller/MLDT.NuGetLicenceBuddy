@@ -1,6 +1,6 @@
-﻿using System.Text.RegularExpressions;
+using System.Text.RegularExpressions;
 
-namespace Mmu.NuGetLicenceBuddy.Areas.PackageReading.Models
+namespace Mmu.Mldt.NuGetLicenceBuddy.Areas.PackageReading.Models
 {
     public class NugetPackages(
         IReadOnlyCollection<NugetPackage> values,

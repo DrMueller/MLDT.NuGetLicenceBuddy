@@ -1,13 +1,13 @@
-﻿using CommandLine;
+using CommandLine;
 using JetBrains.Annotations;
-using Mmu.NuGetLicenceBuddy.Infrastructure.LanguageExtensions.Types.Maybes;
-using Mmu.NuGetLicenceBuddy.Infrastructure.LanguageExtensions.Types.Maybes.Implementation;
-using Mmu.NuGetLicenceBuddy.Infrastructure.Logging.Services;
-using Mmu.NuGetLicenceBuddy.Infrastructure.Options.Models;
-using Mmu.NuGetLicenceBuddy.Infrastructure.Options.Services.Servants;
-using Mmu.NuGetLicenceBuddy.Infrastructure.Outputs.Services;
+using Mmu.Mldt.NuGetLicenceBuddy.Infrastructure.LanguageExtensions.Types.Maybes;
+using Mmu.Mldt.NuGetLicenceBuddy.Infrastructure.LanguageExtensions.Types.Maybes.Implementation;
+using Mmu.Mldt.NuGetLicenceBuddy.Infrastructure.Logging.Services;
+using Mmu.Mldt.NuGetLicenceBuddy.Infrastructure.Options.Models;
+using Mmu.Mldt.NuGetLicenceBuddy.Infrastructure.Options.Services.Servants;
+using Mmu.Mldt.NuGetLicenceBuddy.Infrastructure.Outputs.Services;
 
-namespace Mmu.NuGetLicenceBuddy.Infrastructure.Options.Services.Implementation
+namespace Mmu.Mldt.NuGetLicenceBuddy.Infrastructure.Options.Services.Implementation
 {
     [UsedImplicitly]
     public class OptionsFactory(

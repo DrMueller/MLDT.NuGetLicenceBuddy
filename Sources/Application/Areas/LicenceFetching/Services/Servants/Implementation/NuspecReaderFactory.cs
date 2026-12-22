@@ -1,8 +1,8 @@
-﻿using JetBrains.Annotations;
-using Mmu.NuGetLicenceBuddy.Areas.PackageReading.Models;
-using Mmu.NuGetLicenceBuddy.Infrastructure.LanguageExtensions;
-using Mmu.NuGetLicenceBuddy.Infrastructure.LanguageExtensions.Types.Maybes;
-using Mmu.NuGetLicenceBuddy.Infrastructure.LanguageExtensions.Types.Maybes.Implementation;
+using JetBrains.Annotations;
+using Mmu.Mldt.NuGetLicenceBuddy.Areas.PackageReading.Models;
+using Mmu.Mldt.NuGetLicenceBuddy.Infrastructure.LanguageExtensions;
+using Mmu.Mldt.NuGetLicenceBuddy.Infrastructure.LanguageExtensions.Types.Maybes;
+using Mmu.Mldt.NuGetLicenceBuddy.Infrastructure.LanguageExtensions.Types.Maybes.Implementation;
 using NuGet.Common;
 using NuGet.Packaging;
 using NuGet.Packaging.Core;
@@ -10,7 +10,7 @@ using NuGet.Protocol;
 using NuGet.Protocol.Core.Types;
 using NuGet.Versioning;
 
-namespace Mmu.NuGetLicenceBuddy.Areas.LicenceFetching.Services.Servants.Implementation
+namespace Mmu.Mldt.NuGetLicenceBuddy.Areas.LicenceFetching.Services.Servants.Implementation
 {
     [UsedImplicitly]
     public class NuspecReaderFactory : INuspecReaderFactory

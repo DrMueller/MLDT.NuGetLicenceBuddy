@@ -1,6 +1,6 @@
-﻿using Mmu.NuGetLicenceBuddy.Infrastructure.Options.Models;
+using Mmu.Mldt.NuGetLicenceBuddy.Infrastructure.Options.Models;
 
-namespace Mmu.NuGetLicenceBuddy.Areas.Orchestration.Services
+namespace Mmu.Mldt.NuGetLicenceBuddy.Areas.Orchestration.Services
 {
     public interface IOrchestrator
     {

@@ -1,7 +1,7 @@
-﻿using System.Text;
-using Mmu.NuGetLicenceBuddy.Areas.LicenceFetching.Models;
+using System.Text;
+using Mmu.Mldt.NuGetLicenceBuddy.Areas.LicenceFetching.Models;
 
-namespace Mmu.NuGetLicenceBuddy.Areas.OutputFormatting.Implementation
+namespace Mmu.Mldt.NuGetLicenceBuddy.Areas.OutputFormatting.Implementation
 {
     public class HtmlTableFactory : IHtmlTableFactory
     {

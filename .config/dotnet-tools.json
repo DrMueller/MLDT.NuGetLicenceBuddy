@@ -2,10 +2,10 @@
   "version": 1,
   "isRoot": true,
   "tools": {
-    "nugetlicencebuddy": {
+    "mldt.nugetlicencebuddy": {
       "version": "1.0.31",
       "commands": [
-        "nugetlicencebuddy"
+        "mldt.nugetlicencebuddy"
       ],
       "rollForward": false
     }

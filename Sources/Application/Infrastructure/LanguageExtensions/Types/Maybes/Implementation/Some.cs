@@ -1,4 +1,4 @@
-namespace Mmu.NuGetLicenceBuddy.Infrastructure.LanguageExtensions.Types.Maybes.Implementation
+namespace Mmu.Mldt.NuGetLicenceBuddy.Infrastructure.LanguageExtensions.Types.Maybes.Implementation
 {
     public class Some<T>(T content) : Maybe<T>
     {

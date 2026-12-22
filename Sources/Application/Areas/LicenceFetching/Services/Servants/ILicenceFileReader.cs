@@ -1,7 +1,7 @@
-﻿using Mmu.NuGetLicenceBuddy.Areas.LicenceFetching.Models;
-using Mmu.NuGetLicenceBuddy.Infrastructure.LanguageExtensions.Types.Maybes;
+using Mmu.Mldt.NuGetLicenceBuddy.Areas.LicenceFetching.Models;
+using Mmu.Mldt.NuGetLicenceBuddy.Infrastructure.LanguageExtensions.Types.Maybes;
 
-namespace Mmu.NuGetLicenceBuddy.Areas.LicenceFetching.Services.Servants
+namespace Mmu.Mldt.NuGetLicenceBuddy.Areas.LicenceFetching.Services.Servants
 {
     public interface ILicenceFileReader
     {

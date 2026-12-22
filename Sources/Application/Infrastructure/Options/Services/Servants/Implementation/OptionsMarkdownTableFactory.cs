@@ -1,10 +1,10 @@
-﻿using System.Diagnostics;
+using System.Diagnostics;
 using System.Text;
 using CommandLine;
-using Mmu.NuGetLicenceBuddy.Infrastructure.LanguageExtensions;
-using Mmu.NuGetLicenceBuddy.Infrastructure.Options.Models;
+using Mmu.Mldt.NuGetLicenceBuddy.Infrastructure.LanguageExtensions;
+using Mmu.Mldt.NuGetLicenceBuddy.Infrastructure.Options.Models;
 
-namespace Mmu.NuGetLicenceBuddy.Infrastructure.Options.Services.Servants.Implementation
+namespace Mmu.Mldt.NuGetLicenceBuddy.Infrastructure.Options.Services.Servants.Implementation
 {
     public class OptionsMarkdownTableFactory : IOptionsMarkdownTableFactory
     {

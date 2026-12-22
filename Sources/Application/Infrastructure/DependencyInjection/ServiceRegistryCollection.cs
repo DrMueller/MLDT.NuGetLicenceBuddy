@@ -1,9 +1,9 @@
-﻿using System.IO.Abstractions;
+using System.IO.Abstractions;
 using JetBrains.Annotations;
 using Lamar;
 using Microsoft.Extensions.DependencyInjection;
 
-namespace Mmu.NuGetLicenceBuddy.Infrastructure.DependencyInjection
+namespace Mmu.Mldt.NuGetLicenceBuddy.Infrastructure.DependencyInjection
 {
     [UsedImplicitly]
     public class ServiceRegistryCollection : ServiceRegistry

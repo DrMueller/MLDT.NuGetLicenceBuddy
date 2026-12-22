@@ -1,4 +1,4 @@
-﻿# NuGet Licence Buddy [![NuGet](https://img.shields.io/nuget/v/nuget-license.svg)](https://www.nuget.org/packages/NuGetLicenceBuddy)
+﻿# MLDT NuGet Licence Buddy [![NuGet](https://img.shields.io/nuget/v/MLDT.NuGetLicenceBuddy.svg)](https://www.nuget.org/packages/MLDT.NuGetLicenceBuddy)
 
 A .NET tool to print and validate the licences of .NET code.  
 This tool supports all versions that can produce a `project.assets.json` file.  
@@ -15,25 +15,25 @@ steps:
 - task: petersendev.dotnet-global-tool-installer.DotnetGlobalToolInstaller.DotnetGlobalToolInstaller@0
   displayName: '.NET Core Global Tool'
   inputs:
-    name: nugetlicencebuddy
+    name: mldt.nugetlicencebuddy
     versionSpec: 1.0.17
 
-- script: 'nugetlicencebuddy -t true -s $(Build.SourcesDirectory)'
+- script: 'mldt.nugetlicencebuddy -t true -s $(Build.SourcesDirectory)'
   displayName: 'Run Licence Buddy'
 ```
 
 ## Example configurations
 
 ```
-nugetlicencebuddy -i -s $(Build.SourcesDirectory) -e .*(Microsoft^|System).* -o $(Build.SourcesDirectory)\Sources\Application\bin\Debug -m
+mldt.nugetlicencebuddy -i -s $(Build.SourcesDirectory) -e .*(Microsoft^|System).* -o $(Build.SourcesDirectory)\Sources\Application\bin\Debug -m
 
-nugetlicencebuddy -i -s $(Build.SourcesDirectory) -e .*(Microsoft^|System).* -o $(Build.SourcesDirectory)\Sources\Application\bin\Debug -m -a MIT
+mldt.nugetlicencebuddy -i -s $(Build.SourcesDirectory) -e .*(Microsoft^|System).* -o $(Build.SourcesDirectory)\Sources\Application\bin\Debug -m -a MIT
 ```
 
 
 ## Options
 
-Usage: nugetlicencebuddy [options]
+Usage: mldt.nugetlicencebuddy [options]
 
 Option                          | Description                                                                                                                                                         
 ------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------

@@ -3,8 +3,8 @@ name: 1.0$(rev:.r) # build numbering format
 variables:
   BuildConfiguration: 'Release'
   FolderToPack: 'Application'
-  SolutionName: 'NuGetLicenceBuddy.sln' 
-  ApplicationSubPath: 'NuGetLicenceBuddy' # The logic doesn't use the full repository name, therefore we cant use the build variable
+  SolutionName: 'MLDT.NuGetLicenceBuddy.sln' 
+  ApplicationSubPath: 'MLDT.NuGetLicenceBuddy' # The logic doesn't use the full repository name, therefore we cant use the build variable
   ReSharperSettingsFileName: 'CISettings_NuGet.DotSettings'
 
 resources:

@@ -1,7 +1,7 @@
-﻿using JetBrains.Annotations;
-using Mmu.NuGetLicenceBuddy.Infrastructure.LanguageExtensions.Invariance;
+using JetBrains.Annotations;
+using Mmu.Mldt.NuGetLicenceBuddy.Infrastructure.LanguageExtensions.Invariance;
 
-namespace Mmu.NuGetLicenceBuddy.Areas.PackageReading.Models
+namespace Mmu.Mldt.NuGetLicenceBuddy.Areas.PackageReading.Models
 {
     [PublicAPI]
     public class NugetPackage

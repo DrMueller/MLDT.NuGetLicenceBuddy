@@ -1,13 +1,13 @@
-﻿using JetBrains.Annotations;
-using Mmu.NuGetLicenceBuddy.Areas.PackageReading.Models;
-using Mmu.NuGetLicenceBuddy.Areas.PackageReading.Services.Servants;
-using Mmu.NuGetLicenceBuddy.Infrastructure.LanguageExtensions.Types.Maybes;
-using Mmu.NuGetLicenceBuddy.Infrastructure.LanguageExtensions.Types.Maybes.Implementation;
-using Mmu.NuGetLicenceBuddy.Infrastructure.Logging.Services;
-using Mmu.NuGetLicenceBuddy.Infrastructure.Outputs.Services;
+using JetBrains.Annotations;
+using Mmu.Mldt.NuGetLicenceBuddy.Areas.PackageReading.Models;
+using Mmu.Mldt.NuGetLicenceBuddy.Areas.PackageReading.Services.Servants;
+using Mmu.Mldt.NuGetLicenceBuddy.Infrastructure.LanguageExtensions.Types.Maybes;
+using Mmu.Mldt.NuGetLicenceBuddy.Infrastructure.LanguageExtensions.Types.Maybes.Implementation;
+using Mmu.Mldt.NuGetLicenceBuddy.Infrastructure.Logging.Services;
+using Mmu.Mldt.NuGetLicenceBuddy.Infrastructure.Outputs.Services;
 using Newtonsoft.Json.Linq;
 
-namespace Mmu.NuGetLicenceBuddy.Areas.PackageReading.Services.Implementation
+namespace Mmu.Mldt.NuGetLicenceBuddy.Areas.PackageReading.Services.Implementation
 {
     [UsedImplicitly]
     public class PackageReader(

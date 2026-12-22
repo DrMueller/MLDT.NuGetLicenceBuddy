@@ -1,7 +1,7 @@
-﻿using Mmu.NuGetLicenceBuddy.Areas.PackageReading.Models;
+using Mmu.Mldt.NuGetLicenceBuddy.Areas.PackageReading.Models;
 using NuGet.Packaging;
 
-namespace Mmu.NuGetLicenceBuddy.Areas.LicenceFetching.Services.Servants
+namespace Mmu.Mldt.NuGetLicenceBuddy.Areas.LicenceFetching.Services.Servants
 {
     public interface INuspecReaderFactory
     {

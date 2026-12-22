@@ -1,4 +1,4 @@
-﻿namespace Mmu.NuGetLicenceBuddy.Infrastructure.Logging.Models
+namespace Mmu.Mldt.NuGetLicenceBuddy.Infrastructure.Logging.Models
 {
     public enum LogLevel
     {

@@ -1,7 +1,7 @@
-﻿using System.Reflection;
+using System.Reflection;
 using System.Text;
 
-namespace Mmu.NuGetLicenceBuddy.Infrastructure.LanguageExtensions
+namespace Mmu.Mldt.NuGetLicenceBuddy.Infrastructure.LanguageExtensions
 {
     public static class EnumerableExtensions
     {

@@ -1,6 +1,6 @@
-﻿using Lamar;
+using Lamar;
 
-namespace Mmu.NuGetLicenceBuddy.Infrastructure.DependencyInjection
+namespace Mmu.Mldt.NuGetLicenceBuddy.Infrastructure.DependencyInjection
 {
     internal static class ContainerFactory
     {

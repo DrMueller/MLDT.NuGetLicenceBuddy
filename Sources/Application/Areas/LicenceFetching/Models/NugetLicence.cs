@@ -1,4 +1,4 @@
-﻿namespace Mmu.NuGetLicenceBuddy.Areas.LicenceFetching.Models
+namespace Mmu.Mldt.NuGetLicenceBuddy.Areas.LicenceFetching.Models
 {
     public record NugetLicence(
         string NugetIdentifier,

@@ -1,4 +1,4 @@
-namespace Mmu.NuGetLicenceBuddy.Infrastructure.LanguageExtensions.Types.Eithers.Implementation
+namespace Mmu.Mldt.NuGetLicenceBuddy.Infrastructure.LanguageExtensions.Types.Eithers.Implementation
 {
     public class Left<TLeft, TRight>(TLeft content) : Either<TLeft, TRight>
     {
